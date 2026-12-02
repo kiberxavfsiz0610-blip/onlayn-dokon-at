@@ -1,4 +1,4 @@
-currency = "EUR"
+currency = "UZS"
 
 products = {
     "Telefon": 2000000,
@@ -12,3 +12,10 @@ def show_catalog():
         print(f"{name}: {price} {currency}")
 
 show_catalog()
+cart = []
+
+def add_to_cart(name):
+    cart.append(name)
+    print(f"Savatga qo'shildi: {name}")
+
+add_to_cart("Telefon")
