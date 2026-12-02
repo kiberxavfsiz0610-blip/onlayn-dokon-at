@@ -12,3 +12,8 @@ def show_catalog():
         print(f"{name}: {price} {currency}")
 
 show_catalog()
+cart = []
+
+def add_to_cart(name):
+    cart.append(name)
+    print(f"Savatga qo'shildi: {name}")
