@@ -17,3 +17,5 @@ cart = []
 def add_to_cart(name):
     cart.append(name)
     print(f"Savatga qo'shildi: {name}")
+
+add_to_cart("Telefon")
