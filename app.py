@@ -1,4 +1,4 @@
-currency = "UZS"
+currency = "USD"
 
 products = {
     "Telefon": 2000000,
