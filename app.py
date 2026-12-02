@@ -10,3 +10,5 @@ print("Onlayn do'kon")
 def show_catalog():
     for name, price in products.items():
         print(f"{name}: {price} {currency}")
+
+show_catalog()
