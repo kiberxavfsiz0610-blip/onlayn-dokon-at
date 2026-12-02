@@ -22,3 +22,5 @@ add_to_cart("Telefon")
 def create_order():
     total = sum(products[name] for name in cart)
     print(f"Buyurtma summasi: {total} {currency}")
+
+create_order()
