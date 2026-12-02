@@ -19,3 +19,6 @@ def add_to_cart(name):
     print(f"Savatga qo'shildi: {name}")
 
 add_to_cart("Telefon")
+def create_order():
+    total = sum(products[name] for name in cart)
+    print(f"Buyurtma summasi: {total} {currency}")
